@@ -4,3 +4,11 @@
 models/
 data/
 gold/
+
+# hygiene (added for experiment4 / extensions)
+__pycache__/
+*.pyc
+.DS_Store
+*.out
+*.aux
+*.log

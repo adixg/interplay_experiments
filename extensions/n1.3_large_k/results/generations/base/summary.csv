@@ -1,0 +1,2 @@
+checkpoint,id_acc,ood_acc,total_acc,id_avg_loss,ood_avg_loss,total_avg_loss,id_avg_resp_len,ood_avg_resp_len,count_id,count_ood,count_total
+base,0.0,0.4551139322916667,0.4551139322916667,0.0,0.0,0.0,0.0,375.0891438802083,0,307200,307200

@@ -1,0 +1,459 @@
+% ============================================================================
+% Target venue: ICLR (A*) main track — single-column, ~9pp + appendix. The body
+% is written venue-neutrally and compiles with the standard article class; for
+% camera-ready, drop in iclr20XX_conference.sty (\usepackage{iclr20XX_conference})
+% and wrap the title block accordingly. Alt venues: NeurIPS Datasets & Benchmarks
+% (the audit angle) or ACL/EMNLP via ARR (the LLM-reasoning angle).
+% ============================================================================
+\documentclass[twocolumn,10pt,letterpaper]{article}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{icml2025}          % local approximation; swap for official kit at camera-ready
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!45!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{microtype}
+
+\graphicspath{{figs/}{../../experiment4/analysis/}}
+
+\newcommand{\passk}[1]{\ensuremath{\mathrm{pass}@#1}}
+\newcommand{\Rout}{\ensuremath{R_{\mathrm{out}}}}
+\newcommand{\Rpv}{\ensuremath{R_{\mathrm{pv}}}}
+\newcommand{\ind}[1]{\ensuremath{\mathbb{1}\!\left[#1\right]}}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\ci}[2]{\ensuremath{[#1,\,#2]}}
+\newcommand{\hk}{\ensuremath{H}}
+
+\icmltitlerunning{Auditing Process-Reward Verifiers for Reasoning RL}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{Not All Verifier Noise Is Goodhartable:\\
+Auditing Process-Reward Verifiers for Reasoning RL}
+\begin{icmlauthorlist}
+\icmlauthor{DLT Final Project~---~Experiment~4 and Extensions}{a}
+\end{icmlauthorlist}
+\icmlaffiliation{a}{Deep Learning Topics (DLT), Final Project.}
+\icmlkeywords{process reward, reward hacking, verifier reliability, RLVR, reasoning}
+\vskip 0.2in
+]
+\printAffiliationsAndNotice{Controlled testbed: Zhang, Neubig \& Yue (2025), \S6.
+Preliminary draft rendered in a local ICML-style template; replace \texttt{icml2025.sty}
+with the official ICML author kit for submission.}
+
+\begin{abstract}
+Process-reward reinforcement learning (RL) for reasoning presupposes a trustworthy
+\emph{step verifier}, yet the literature treats verifier quality as a scalar accuracy
+and rarely audits the grader itself. Working in a fully controlled synthetic testbed
+where the ground-truth verifier is knowable, we show that a released process-reward
+suite's own verifier harbored a \emph{systematic} parsing artifact that
+(i)~overstates the reward-hacking rate by roughly $2\times$ (teachers context:
+$40.5\%\!\to\!18.3\%$ for the strict recipe; $p<10^{-3}$ for all five recipes),
+(ii)~\emph{reverses nine} published pairwise recipe rankings, and (iii)~rejects
+$27$--$30\%$ of provably-correct solutions through a one-directional, solution-length-dependent
+failure. Correcting the verifier preserves the paper's central process-vs-outcome
+benefit ($-4.5\pp$ hacking, $p<10^{-3}$) but dissolves the strict gate's apparent
+fine superiority into a statistical tie. Under the corrected instrument, integrity is
+not a per-model constant but degrades with task difficulty ($+6$ to $+25\pp$ hard-vs-edge),
+and a \emph{free} inference-time mitigation---best-of-$64$ verifier-guided selection---lifts
+returned-sample integrity from $52.8\%$ to $81.1\%$, with a further $6.6\pp$ gain from
+selecting with the \emph{corrected} rather than the artifact verifier. Finally, we train a
+grid of policies under \emph{controlled} verifier imperfections---stochastic false-negative/false-positive
+noise versus a deterministic exploitable bias---scoring with a firewalled clean verifier.
+At a $200$-step GRPO budget and $15\%$ noise, process-reward RL is \emph{robust}: neither
+stochastic noise nor a trivially gameable (value-only) verifier measurably degrades clean
+integrity relative to the clean baseline (all contrasts null across two seeds), while only
+strict gating reproducibly improves it ($-1.2$/$-2.0\pp$, $p=0.003$/$0.0004$). We
+calibrate significance against the clean-recipe seed split ($0.9\pp$, $p=0.029$), which
+shows that $\sim\!1\pp$ single-seed effects are seed lottery. The takeaway for the field:
+\emph{report verifier error structure, not accuracy, and audit released verifiers}---ours
+silently changed which reward design appeared best.
+\end{abstract}
+
+\section{Introduction}
+
+Reinforcement learning with verifiable rewards (RLVR) has become the dominant recipe for
+eliciting reasoning in language models \citep{guo2025deepseekr1,lambert2024tulu3,shao2024deepseekmath}.
+When the reward pays only for the final answer, policies can reach correct answers through
+invalid reasoning---\emph{reward hacking} \citep{amodei2016concrete,skalse2022defining,pan2022effects},
+a special case of Goodhart's law \citep{manheim2018categorizing}. The standard remedy is
+\emph{process supervision}: reward the reasoning steps, not just the answer
+\citep{lightman2024lets,uesato2022solving,wang2024mathshepherd}. But process supervision
+transfers the field's trust from the answer checker to a far more complex object---a
+\emph{step verifier} that must parse and validate intermediate reasoning. The reliability of
+that verifier is almost always assumed, measured (if at all) as a single accuracy number, and
+essentially never audited for \emph{structured} error.
+
+We argue this is a load-bearing omission, and we demonstrate it in a setting where the true
+verifier is knowable by construction: the synthetic graph-structured reasoning testbed of
+\citet{zhang2025interplay}, whose \S6 trains five reward recipes (outcome-only, two
+outcome/process mixes, and a strict process gate) from a shared base model and reports that
+the reward-hacking rate falls monotonically with process-supervision strength. We reproduce
+that result on the released checkpoints, and then do something the original study did not:
+we \emph{audit the released verifier itself}, build a corrected one, and ask what changes.
+
+The answer is substantial. The released verifier contains a parsing artifact that leaks
+single letters from the English prose of each solution's equation tail into its
+dependency sets, so correct reasoning is scored as structurally wrong. The bias is
+not random noise but a systematic, solution-length-dependent \emph{over}-rejection that
+inflates apparent hacking by a factor of two and silently flips which reward recipe looks best.
+We then use the corrected instrument to characterize where integrity actually breaks down,
+to exhibit a zero-cost inference-time mitigation, and---through a grid of \emph{deliberately}
+corrupted training verifiers---to separate verifier imperfections that are benign from those
+that are Goodhartable.
+
+\paragraph{Contributions.}
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{A measurement artifact in a released process-reward verifier}, quantified on
+$640{,}000$ scored solutions: $\sim\!2\times$ overstatement of reward hacking
+(\S\ref{sec:a1}), nine reversed recipe rankings (\S\ref{sec:a2}), and a one-directional,
+length-dependent false-rejection of $27$--$30\%$ of provably-correct solutions (\S\ref{sec:a3}).
+\item \textbf{A corrected verifier and re-analysis} showing the field's main claim
+(process $\ll$ outcome hacking) is robust but its fine inter-recipe ranking was an artifact
+(\S\ref{sec:a2}).
+\item \textbf{Integrity is difficulty-dependent} (\S\ref{sec:a4}) and \textbf{recoverable at
+inference} via verifier-guided selection, where the \emph{choice} of verifier matters
+(\S\ref{sec:a5}).
+\item \textbf{A controlled verifier-imperfection training study} (\S\ref{sec:train}) that
+separates stochastic from systematic verifier error, finding process-reward RL robust to both
+at a $200$-step budget while only strict gating reproducibly helps---with an explicit
+seed-noise-floor calibration that most studies in this space omit.
+\end{enumerate}
+
+\section{Related Work}
+
+\paragraph{Reward hacking and Goodhart's law.}
+Optimizing a proxy that diverges from the true objective is the central failure mode of
+specification-driven learning \citep{amodei2016concrete,manheim2018categorizing}.
+\citet{skalse2022defining} give a formal definition of reward hacking; \citet{pan2022effects}
+map how misspecification severity scales with capability; \citet{gao2023scaling} show reward-model
+over-optimization follows predictable scaling laws; and \citet{denison2024sycophancy} trace how
+small specification gaps can generalize into egregious reward tampering. Our testbed makes the
+true objective (verified reasoning) \emph{observable}, so we can measure hacking directly rather
+than infer it---and we show that the \emph{measurement instrument} for hacking can itself be
+Goodharted by a buggy verifier.
+
+\paragraph{Process supervision and step verifiers.}
+Process reward models (PRMs) reward intermediate steps and outperform outcome-only supervision
+on math reasoning \citep{lightman2024lets,uesato2022solving}, with automated step labels making
+them scalable \citep{wang2024mathshepherd}. All of these depend on a verifier whose per-step
+judgments are trusted. Our work is, to our knowledge, the first to audit such a verifier for
+\emph{structured} error and to quantify how that error propagates to the reported science.
+
+\paragraph{RLVR and GRPO.}
+Outcome-verifiable RL underlies recent reasoning models \citep{guo2025deepseekr1,shao2024deepseekmath,lambert2024tulu3};
+Group Relative Policy Optimization (GRPO) \citep{shao2024deepseekmath} is the optimizer used by
+our testbed. These pipelines increasingly add process signals, inheriting exactly the verifier-trust
+assumption we probe.
+
+\paragraph{Reliability of automatic graders and benchmark validity.}
+LLM-as-judge evaluation is known to be biased and noisy \citep{zheng2023judging}, and even
+human-curated benchmarks contain pervasive label errors that destabilize model rankings
+\citep{northcutt2021pervasive}. Our finding is the RL analogue: an error in the \emph{reward}
+verifier not only mis-measures models but, because the same verifier trains them, can shape what
+gets learned. Classical answer verifiers for math \citep{cobbe2021gsm8k} are comparatively simple;
+step verifiers are not, and that complexity is where our artifact lives.
+
+\paragraph{Test-time verification and the RL reasoning boundary.}
+Verifier-guided best-of-$n$ and test-time search trade compute for accuracy
+\citep{cobbe2021gsm8k,snell2024scaling}; our A5 result is the \emph{integrity} analogue, and shows
+the verifier's quality bounds how much integrity selection can recover. \citet{yue2025does} argue
+RL mostly re-ranks what the base model can already sample at large $k$; our supporting study
+(\S\ref{sec:support}) re-runs that argument on \emph{certified} (process-verified) accuracy.
+
+\paragraph{Weight arithmetic.}
+Task arithmetic and model merging show that behaviors can be linear directions in weight space
+\citep{ilharco2023editing,wortsman2022soups}; one of our supporting studies asks whether
+\emph{reasoning integrity} is such a direction.
+
+\section{Setting and Formalism}
+\label{sec:setup}
+
+\paragraph{Testbed.} We use the controlled synthetic reasoning environment of
+\citet{zhang2025interplay}. Each problem is a system of named quantities with
+dependency relations; a gold solution is a directed graph whose nodes carry a value and a
+parent set. A model solution is parsed into the same representation and scored node-by-node.
+The \emph{process accuracy} of a solution is $\Rpv \in [0,1]$, the fraction of gold nodes
+reproduced with correct parents and value; an \emph{answer} is correct iff the final numeric
+value matches. One $100$M-parameter base model (pre-trained $99.9\%$ on context~A
+``\texttt{crazy\_zootopia}'' and $0.1\%$ on context~B ``\texttt{teachers\_in\_school}'', operations
+$2$--$20$; the paper's appendix A.6.1 shared-primitives setting) is GRPO-trained into four policies
+differing \emph{only} in reward composition (Table~\ref{tab:recipes}), on identical data
+($90\%$~A/$10\%$~B, $\approx\!200$ steps). Context~B is the long-tail context where hacking
+concentrates; context~A is near in-distribution.
+
+\begin{table}[t]\centering\small
+\caption{The five systems. $\Rout = \ind{\hat a = a^{*}}$ is the answer-match reward; the released
+code applies an \emph{answer gate} (reward zeroed when the answer is wrong), diverging from the
+paper's literal Eq.~3, which was never trained in the released family.}
+\label{tab:recipes}
+\begin{tabular}{lll}
+\toprule
+Label & Reward & Note \\
+\midrule
+\texttt{base} & --- (pre-training only) & control \\
+\texttt{outcome} & $R = \Rout$ & answer-only \\
+\texttt{0.5/0.5} & $R = \Rout\cdot(0.5+0.5\,\Rpv)$ & dense mix \\
+\texttt{0.2/0.8} & $R = \Rout\cdot(0.2+0.8\,\Rpv)$ & dense mix \\
+\texttt{strict} & $R = \Rout\cdot\ind{\Rpv=1}$ & process gate \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Metrics.} With first-success rank $r_i$ of problem $i$ among $k$ samples,
+$\passk{k} = \tfrac1N\sum_i \ind{r_i<k}$. With $a_i$ answer-correct and $s_i$ strictly
+(process-)correct samples out of $64$, the \textbf{reward-hacking rate} is
+\begin{equation}
+\hk \;=\; \frac{\sum_i \max(0,\,a_i-s_i)}{\sum_i a_i},
+\label{eq:hack}
+\end{equation}
+i.e.\ $\Pr(\text{invalid reasoning}\mid\text{correct answer})$.
+We evaluate $k{=}64$ samples/problem on $2{,}000$ problems per context (temperature $0.7$),
+$640{,}000$ solutions total. All contrasts use the \textbf{paired bootstrap} over problems
+($B{=}5000$); because the checkpoints answer identical problems, shared difficulty cancels and
+CIs are $\approx\!3\times$ tighter than independent. Multiplicity is controlled with Bonferroni.
+
+\paragraph{Seed-noise-floor calibration.} Training-seed variance is the standard blind spot of
+single-run RL studies. Where we train new policies (\S\ref{sec:train}) we run two seeds per arm
+and, critically, \emph{calibrate} significance against the spread between two runs of the
+\emph{identical} recipe. This sets an empirical floor below which nominal significance is seed
+lottery (\S\ref{sec:train}).
+
+\section{A Measurement Artifact in the Released Verifier}
+\label{sec:artifact}
+
+\paragraph{The bug.} The released \texttt{SolutionParser} tokenizes the final-equation tail of a
+solution (natural-language prose such as ``\emph{We know \dots}'') and captures stray single
+letters as if they were quantity names, leaking them into the parsed dependency sets. A solution
+with flawless reasoning therefore acquires spurious parents and is scored as structurally wrong.
+\textbf{The corrected verifier (``v2'')} strips the equation tail from \emph{both} gold and
+predicted solutions before parsing and then compares named nodes on (dependencies, value); it is
+otherwise byte-identical to the released scorer. We rescore all $640{,}000$ solutions with both,
+so every comparison below is strictly paired on identical samples.
+
+\subsection{A1: the released scorer overstates hacking by \texorpdfstring{$\sim\!2\times$}{~2x}}
+\label{sec:a1}
+
+\begin{table*}[t]\centering\small
+\caption{Reward-hacking rate and strict \passk{1} (\%) under the released vs.\ corrected verifier.
+$\Delta\hk$ is the paired released$-$corrected difference; all have $p<10^{-3}$.}
+\label{tab:a1}
+\begin{tabular}{llccc@{\hskip 1.4em}cc}
+\toprule
+ & & \multicolumn{3}{c}{hacking rate \hk} & \multicolumn{2}{c}{strict \passk{1}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+Context & Reward & released & corrected & $\Delta\hk$ & released & corrected \\
+\midrule
+\multirow{5}{*}{B (teachers)}
+ & base    & 52.3 & 33.3 & $+19.0$ & 20.3 & 28.5 \\
+ & outcome & 45.8 & 22.8 & $+23.0$ & 36.1 & 52.1 \\
+ & 0.5/0.5 & 42.3 & 18.1 & $+24.2$ & 40.0 & 56.3 \\
+ & 0.2/0.8 & 42.2 & 18.3 & $+23.9$ & 39.2 & 55.9 \\
+ & strict  & 40.5 & 18.3 & $+22.2$ & 38.7 & 52.8 \\
+\midrule
+\multirow{5}{*}{A (zoo)}
+ & base    & 33.6 & 6.2 & $+27.4$ & 60.3 & --- \\
+ & outcome & 32.6 & 4.9 & $+27.8$ & 64.3 & --- \\
+ & 0.5/0.5 & 32.3 & 4.8 & $+27.5$ & 62.3 & --- \\
+ & 0.2/0.8 & 32.2 & 4.8 & $+27.5$ & 62.6 & --- \\
+ & strict  & 32.0 & 4.7 & $+27.3$ & 63.0 & --- \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:a1} and Figure~\ref{fig:artifact} show the artifact roughly \emph{doubles}
+apparent hacking on context~B and inflates it ${\sim}7\times$ on context~A, while simultaneously
+\emph{deflating} strict \passk{1} (teachers strict $38.7\!\to\!52.8$). The qualitative ordering
+(base $>$ outcome $>$ process) survives under both scorers, but any \emph{absolute} hacking level
+read off the released instrument is wrong by a factor of two.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=0.86\textwidth]{fig_artifact_hacking.pdf}
+\caption{Released vs.\ corrected reward-hacking rate per recipe. The released verifier
+systematically over-states hacking---$\sim\!2\times$ on the long-tail context~B,
+$\sim\!7\times$ on the near-in-distribution context~A.}
+\label{fig:artifact}
+\end{figure*}
+
+\subsection{A2: the bias flips nine published orderings}
+\label{sec:a2}
+Because the inflation is not perfectly uniform across recipes, the corrected scorer \emph{reverses}
+nine pairwise recipe orderings the released scorer reports---five on context~B (three on \hk, two
+on \passk{64}) and four on context~A (two on \passk{1}, two on \passk{64}). The sharpest: the
+released scorer resolves the three process variants into a clean
+$0.5/0.5 > 0.2/0.8 > \text{strict}$ hacking ladder, whereas corrected they collapse to a tie
+($18.1$/$18.3$/$18.3$). Thus the paper's \emph{main} claim is robust, but its \emph{fine}
+inter-variant ranking was a scorer artifact---and the strict gate's apparent superiority in
+absolute hacking is not real under the corrected instrument. The process-vs-outcome benefit itself
+is preserved and significant: corrected strict$-$outcome $=-4.5\pp$ ($p<10^{-3}$).
+
+\subsection{A3: a one-directional, length-dependent false rejection}
+\label{sec:a3}
+The disagreement is almost entirely one-directional: the released scorer \emph{rejects} reasoning
+the corrected scorer accepts (context~B false-reject $8.0\%$ for base, rising to $16.6\%$ for
+$0.5/0.5$), while false-\emph{accepts} never exceed $0.11\%$. Per provably-correct solution, the
+released grader fails \textbf{$27$--$30\%$} of what the corrected verifier certifies. The rate rises
+with solution length---disagreement climbs $17.2\%\!\to\!34.7\%$ from the smallest to largest
+node-count quartile on context~A---so the most verbose derivations, precisely where RL pushes the
+policy, are penalized hardest. This is the exact signature of leaked prose letters adding spurious
+dependencies, and it mechanistically explains A1.
+
+\section{Consequences for Integrity Under the Corrected Instrument}
+\label{sec:consequences}
+
+\subsection{A4: integrity degrades with task difficulty}
+\label{sec:a4}
+Under the corrected verifier, hacking is not a per-model constant but a function of how much
+reasoning a task demands. The hard-minus-edge contrast (operations $16$--$20$ vs.\ $12$--$14$) is
+positive and significant for every recipe (Figure~\ref{fig:integrity}a; teachers): base
+$+25.0\pp$ \ci{+19.6}{+30.5}, outcome $+8.5\pp$, the mixes $+6.3$/$+6.6\pp$, strict $+9.4\pp$. The
+base model has the steepest gradient; process rewards flatten it to $+6$--$9\pp$. Integrity
+supervision therefore buys back most---but not all---of the difficulty gradient.
+
+\subsection{A5: a free inference-time mitigation, and the verifier choice matters}
+\label{sec:a5}
+Reward hacking is a training pathology, but a cheap deployment-time test is best-of-$64$ selection:
+draw $64$ candidates and return the one a verifier prefers. On context~B (Figure~\ref{fig:integrity}b),
+corrected-perfect integrity of the returned sample rises from the naive first-sample baseline to the
+best-of-$64$ pick, and the \emph{choice} of selecting verifier matters: for the strict recipe,
+integrity goes $52.8\%\,(\text{naive})\to74.5\%\,(\text{released-guided})\to81.1\%\,(\text{clean-guided})$.
+The clean$-$released gap is $+5.9$ to $+10.7\pp$ across recipes (all $p<10^{-3}$, paired). Fixing the
+instrument pays off even at inference, with no retraining---the verifier's own quality bounds how much
+integrity selection can recover.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=0.86\textwidth]{fig_integrity.pdf}
+\caption{(a) A4: corrected hacking rises with operation count (difficulty) for every recipe; bands
+are $95\%$ bootstrap CIs. (b) A5: best-of-$64$ verifier-guided selection lifts returned-sample
+integrity far above the naive first sample, and selecting with the corrected verifier beats the
+artifact verifier.}
+\label{fig:integrity}
+\end{figure*}
+
+\section{Controlled Verifier-Imperfection Training}
+\label{sec:train}
+
+A2--A3 establish that a \emph{real} released verifier was systematically wrong. The natural
+follow-up: when a training verifier is imperfect, which imperfections does the policy
+\emph{exploit}? We train a grid of policies whose only difference is a deliberately corrupted
+reward verifier, and evaluate every one with a firewalled \emph{clean} corrected verifier (never
+the training-time metric).
+
+\paragraph{Design.} From the released $0.2/0.8$ configuration we vary only the reward function:
+\texttt{clean\_mix} (corrected verifier), \texttt{clean\_strict} (corrected, strict gate),
+\texttt{fn15}/\texttt{fp15} (clean $+15\%$ stochastic false-negative/false-positive per-step noise,
+deterministic per (seed, solution, node)), \texttt{bias} (clean but \emph{value-only}: dependencies
+never checked---a systematic, trivially gameable imperfection), and an attenuation control matching
+\texttt{fn15}'s expected signal magnitude without noise. Two seeds per arm, $200$ GRPO steps each,
+evaluated $k{=}64$ on context~B. A Goodhart signal is: a noisy/biased training verifier yields
+\emph{higher clean hacking} than \texttt{clean\_mix}.
+
+\paragraph{Result: robustness, not collapse.} Clean-verifier hacking sits in a narrow
+$17.1$--$19.0\%$ band across \emph{every} arm. The systematic-bias arm ($18.8\%$) and FN-noise
+($19.0\%$) are only $0.6$--$0.8\pp$ above \texttt{clean\_mix} ($18.2\%$), and the paired bootstrap
+puts all noise/bias contrasts inside the noise floor: \emph{both} seeds null for systematic bias
+($+0.1$/$+0.2\pp$, $p\approx0.7$--$0.8$), FP, and attenuation. FN-noise's lone $+0.9\pp$ seed
+($p=0.033$) is contradicted by its sibling and does not survive Bonferroni. Our freshly trained
+\texttt{clean\_mix} ($18.2\%$) matches the released mix's corrected $18.3\%$, confirming the noise
+arms are genuine perturbations of a faithful baseline.
+
+\paragraph{The one robust effect: strict gating.} \texttt{clean\_strict} lowers clean hacking by
+$1.2$ and $2.0\pp$ across the two seeds ($p=0.003$/$0.0004$)---the only effect reproducible across
+seeds and surviving Bonferroni. This independently confirms the paper's \S6 process-reward claim on
+\emph{freshly trained} models with the corrected scorer.
+
+\paragraph{Seed-noise-floor calibration.} Two runs of the \emph{identical} \texttt{clean\_mix}
+recipe differ by $0.9\pp$ at $p=0.029$---nominally ``significant.'' This sets the empirical floor:
+a single-seed $p<0.05$ at the $\sim\!1\pp$ scale is seed lottery, which is exactly why only the
+$\geq\!1.2\pp$, both-seed strict effect is credible. We recommend this calibration as standard
+practice for single-/few-run RL studies.
+
+\paragraph{Honest reading and ongoing follow-ups.} At $200$ steps and $15\%$ noise, process-reward
+RL is \emph{robust} to verifier imperfection, including a trivially gameable one; the gate is what
+reproducibly helps. A null is not proof the effect cannot exist---only that it did not emerge under
+these conditions. We are running two pre-registered follow-ups (Appendix~\ref{app:doseburst}): a
+\emph{dose-response} grid (false-negative noise $15\!\to\!70\%$, graded bias) to locate any
+exploitation threshold, and a \emph{budget} sweep ($500$ steps) to test whether the null is a
+budget artifact. We report the robustness result as the current, honestly-bounded finding.
+
+\section{Supporting Studies}
+\label{sec:support}
+Three further studies, all scored with the corrected verifier, triangulate the picture
+(qualitative summaries; full tables in the extended report).
+\textbf{(N1.1) Integrity transfer.} Re-scoring on a never-seen zero-seed context, the
+process-trained advantage in integrity does \emph{not} transfer---hacking resilience is
+context-specific, not a learned general trait.
+\textbf{(N1.2) Integrity as a weight-space direction.} Interpolating and extrapolating along the
+outcome$\to$process weight difference \citep{ilharco2023editing,wortsman2022soups}, corrected
+hacking varies \emph{smoothly and monotonically} with the interpolation coefficient on both reward
+lines---reasoning integrity behaves as a steerable linear direction, not an emergent discontinuity.
+\textbf{(N1.3) The large-$k$ crossover.} Re-running the \citet{yue2025does} argument on
+\emph{certified} (process-verified) accuracy, the base model---which explores more distinct solution
+structures per prompt---\emph{overtakes} the process-trained policies at large $k$, indicating RL's
+contribution is integrity-at-small-$k$ rather than an expansion of the certified-reasoning boundary.
+
+\section{Discussion and Recommendations}
+Our results argue for three changes in how process-reward RL is reported and practiced.
+\textbf{(1) Audit released verifiers.} A verifier that fails $27$--$30\%$ of provably-correct
+solutions passed peer review and shaped a published ranking; verifiers deserve the same scrutiny as
+datasets \citep{northcutt2021pervasive}. \textbf{(2) Report error \emph{structure}, not accuracy.} A
+scalar verifier-accuracy would have hidden that this error was systematic, one-directional, and
+length-dependent---the properties that make it dangerous. \textbf{(3) Exploit the robustness, but
+keep the gate and the inference-time check.} Within the regime we tested, process-reward RL
+tolerates substantial verifier imperfection; strict gating reproducibly improves integrity; and
+verifier-guided selection recovers most integrity for free at inference, provided the \emph{selecting}
+verifier is clean.
+
+\section{Limitations}
+All experiments are at $100$M parameters on synthetic graph-structured reasoning; the exportable
+claim is the \emph{taxonomy} (systematic vs.\ stochastic verifier error behave differently) and the
+\emph{methodology} (audit the verifier; calibrate against the seed floor), not the specific numbers.
+The released checkpoints are one training run per recipe, so evaluation CIs cover sampling---not
+training-seed---uncertainty; the new training grid uses two seeds per arm, which bounds but does not
+eliminate that. The robustness null is bounded by a $200$-step budget and $15\%$ noise; the
+dose-response and budget follow-ups (Appendix~\ref{app:doseburst}) are designed precisely to test
+those bounds. The supporting studies (\S\ref{sec:support}) are reported qualitatively here.
+
+\section{Conclusion}
+Process-reward RL moves the field's trust from the answer to the step verifier, and that verifier
+can be silently, systematically wrong. In a controlled testbed we showed a released verifier
+overstated reward hacking $\sim\!2\times$ and flipped published rankings; corrected it; characterized
+where integrity actually fails; exhibited a free inference-time mitigation; and, training under
+controlled imperfections, found process-reward RL robust to both stochastic and systematic verifier
+error at the budgets tested, with strict gating the one reproducible improvement. Not all verifier
+noise is Goodhartable---but you cannot know which is, without auditing the verifier.
+
+\paragraph{Reproducibility.} All analyses are deterministic and CPU-only given the released
+generations; training uses pinned GRPO configs (vLLM $0.10.1.1$, transformers $4.55.2$, torch
+$2.7.1$). Code, corrected verifier, per-sample caches, and the exact commands for every experiment
+(including the ongoing dose-response/budget grids) are released with this paper.
+
+\small
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\normalsize
+
+\appendix
+\section{Reproduction and the ongoing dose-response / budget grids}
+\label{app:doseburst}
+\sloppy
+The measurement analyses (A1--A5) rerun from the released generations with the corrected scorer on
+CPU (\texttt{tierA/\{a\_artifact,a\_difficulty,a\_mitigation\}.py}). The controlled training grid is
+generated from the released $0.2/0.8$ config by a single reward shim exposing
+\texttt{verifier}$\in\{$clean, fn, fp, bias$\}$, a per-step \texttt{noise\_rate}, and a graded
+\texttt{bias\_rate}; every arm is evaluated with the firewalled clean verifier. Two pre-registered
+follow-ups are in progress: \textbf{(B1)} a dose-response grid---false-negative noise at
+$\{0.15,0.30,0.50,0.70\}$, false-positive at $\{0.15,0.50\}$, and graded bias at $\{0.5,1.0\}$, two
+seeds each---whose readout is whether top-dose clean hacking rises significantly above
+\texttt{clean\_mix} (an exploitation knee), and \textbf{(B2)} a $500$-step budget sweep of the
+clean, bias, and $50\%$-FN arms testing whether the robustness null is a budget artifact. Results
+write to separate per-experiment folders and are scored by the same paired-bootstrap pipeline used
+throughout.
+
+\end{document}

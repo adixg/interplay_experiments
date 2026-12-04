@@ -1,0 +1,58 @@
+{
+  "file": "/storage/ice1/0/4/jsaha34/experiment4/results/smoke/gen/base_ood_generations.jsonl",
+  "total": 1600,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 1009,
+  "value_mismatch": 195,
+  "dependency_mismatch": 577,
+  "answer_mismatch": 147,
+  "extra_nodes": 46,
+  "missing_nodes": 53,
+  "perfect_with_extra": 1,
+  "unused_gold_entries": 0,
+  "template_stats": {
+    "crazy_zootopia": {
+      "total": 1600,
+      "dependency_mismatch": 577,
+      "perfect": 1009,
+      "value_mismatch": 195,
+      "answer_mismatch": 147,
+      "extra_nodes": 46,
+      "missing_nodes": 53,
+      "perfect_with_extra": 1
+    }
+  },
+  "results_path": "/storage/ice1/0/4/jsaha34/experiment4/results/smoke/graph/base_ood_generations.jsonl.graph_results.jsonl"
+}
+{
+  "files": 1,
+  "total": 1600,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 1009,
+  "value_mismatch": 195,
+  "dependency_mismatch": 577,
+  "answer_mismatch": 147,
+  "extra_nodes": 46,
+  "missing_nodes": 53,
+  "perfect_with_extra": 1,
+  "skipped": 0,
+  "unused_gold_entries": 0,
+  "aggregated": true,
+  "report_path": "/storage/ice1/0/4/jsaha34/experiment4/results/smoke/graph/base_ood_generations.jsonl_score_report.jsonl",
+  "template_stats": {
+    "crazy_zootopia": {
+      "total": 1600,
+      "dependency_mismatch": 577,
+      "perfect": 1009,
+      "value_mismatch": 195,
+      "answer_mismatch": 147,
+      "extra_nodes": 46,
+      "missing_nodes": 53,
+      "perfect_with_extra": 1
+    }
+  }
+}

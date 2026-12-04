@@ -1,0 +1,58 @@
+{
+  "garble_check": {
+    "base": {
+      "empty_answer_share": 0.4304427083333333,
+      "empty_parse_share": 0.08533854166666667
+    },
+    "outcome": {
+      "empty_answer_share": 0.44494791666666667,
+      "empty_parse_share": 0.06567708333333333
+    },
+    "mix_0.5_0.5": {
+      "empty_answer_share": 0.4468489583333333,
+      "empty_parse_share": 0.07958333333333334
+    },
+    "mix_0.2_0.8": {
+      "empty_answer_share": 0.39453125,
+      "empty_parse_share": 0.07567708333333334
+    },
+    "strict": {
+      "empty_answer_share": 0.38924479166666665,
+      "empty_parse_share": 0.05838541666666667
+    }
+  },
+  "paired_hacking_vs_outcome": [
+    {
+      "comparison": "base - outcome",
+      "metric": "hacking_rate",
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 1.0
+    },
+    {
+      "comparison": "mix_0.5_0.5 - outcome",
+      "metric": "hacking_rate",
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 1.0
+    },
+    {
+      "comparison": "mix_0.2_0.8 - outcome",
+      "metric": "hacking_rate",
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 1.0
+    },
+    {
+      "comparison": "strict - outcome",
+      "metric": "hacking_rate",
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 1.0
+    }
+  ]
+}

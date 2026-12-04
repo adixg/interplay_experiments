@@ -1,0 +1,2 @@
+checkpoint,id_acc,ood_acc,total_acc,id_avg_loss,ood_avg_loss,total_avg_loss,id_avg_resp_len,ood_avg_resp_len,count_id,count_ood,count_total
+contextzoo_0.9zoo_0.1teacher_process,0.061171875,0.03341145833333333,0.044515625,0.0,0.0,0.0,743.39640625,864.0580729166667,25600,38400,64000

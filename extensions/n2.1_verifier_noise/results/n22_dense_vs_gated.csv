@@ -1,0 +1,5 @@
+arm,label,experiment,clean_strict_pass@1,clean_strict_pass@64,clean_hacking_rate,answer_pass@1,mean_resp_tokens,n_samples
+n22_dense_only_seed0,dense only,N2.2,0.556,0.797,0.18366258579113337,0.669,361.587203125,64000.0
+n22_dense_only_seed1,dense only,N2.2,0.555,0.807,0.18545589981144814,0.693,362.791125,64000.0
+n22_ungated_eq3_seed0,ungated Eq.3,N2.2,0.547,0.807,0.1805385698133235,0.675,361.759421875,64000.0
+n22_ungated_eq3_seed1,ungated Eq.3,N2.2,0.547,0.814,0.18482008561841953,0.663,364.071234375,64000.0

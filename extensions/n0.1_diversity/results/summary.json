@@ -1,0 +1,148 @@
+{
+  "paired": [
+    {
+      "ctx": "zoo",
+      "comparison": "outcome - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.07099999999999995,
+      "lo": -0.0990000000000002,
+      "hi": -0.04299999999999993,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.5_0.5 - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.11499999999999999,
+      "lo": -0.14200000000000013,
+      "hi": -0.08900000000000008,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.2_0.8 - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.11099999999999999,
+      "lo": -0.13900000000000012,
+      "hi": -0.08399999999999996,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "strict - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.11699999999999999,
+      "lo": -0.14500000000000013,
+      "hi": -0.09000000000000008,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "base - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": 0.07099999999999995,
+      "lo": 0.04299999999999993,
+      "hi": 0.0990000000000002,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.04400000000000004,
+      "lo": -0.07299999999999995,
+      "hi": -0.018000000000000016,
+      "p": 0.0008
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.040000000000000036,
+      "lo": -0.06902500000000016,
+      "hi": -0.013999999999999901,
+      "p": 0.0008
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "strict - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.04600000000000004,
+      "lo": -0.07599999999999996,
+      "hi": -0.019000000000000017,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "outcome - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.028000000000000025,
+      "lo": -0.10102499999999996,
+      "hi": 0.04899999999999993,
+      "p": 0.4756
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.5_0.5 - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.07200000000000006,
+      "lo": -0.1419999999999999,
+      "hi": -0.0020000000000000018,
+      "p": 0.0456
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.2_0.8 - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.1280000000000001,
+      "lo": -0.19800000000000018,
+      "hi": -0.05800000000000005,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "strict - base",
+      "metric": "mean_distinct_correct",
+      "diff": -0.20199999999999996,
+      "lo": -0.263,
+      "hi": -0.14300000000000002,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "base - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": 0.028000000000000025,
+      "lo": -0.04899999999999993,
+      "hi": 0.10102499999999962,
+      "p": 0.4756
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.04400000000000004,
+      "lo": -0.09200000000000008,
+      "hi": 0.0020000000000000018,
+      "p": 0.0652
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.10000000000000009,
+      "lo": -0.14900000000000002,
+      "hi": -0.05300000000000016,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "strict - outcome",
+      "metric": "mean_distinct_correct",
+      "diff": -0.17399999999999993,
+      "lo": -0.2270250000000001,
+      "hi": -0.12397500000000025,
+      "p": 0.0004
+    }
+  ]
+}

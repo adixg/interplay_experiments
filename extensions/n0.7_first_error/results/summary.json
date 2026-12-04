@@ -1,0 +1,84 @@
+{
+  "paired_vs_outcome": [
+    {
+      "ctx": "zoo",
+      "comparison": "base - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 337,
+      "diff": -0.03434476077368709,
+      "lo": -0.05264672644790029,
+      "hi": -0.016557281211210428,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 251,
+      "diff": 0.014355668480189543,
+      "lo": -0.006848496122965011,
+      "hi": 0.03562843771250126,
+      "p": 0.1856
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 226,
+      "diff": -0.005641980960744641,
+      "lo": -0.024625418063416442,
+      "hi": 0.013521971911102647,
+      "p": 0.5848
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "strict - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 235,
+      "diff": -0.01512381559510756,
+      "lo": -0.03658470245926006,
+      "hi": 0.005846013033134445,
+      "p": 0.1728
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "base - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 974,
+      "diff": 0.016909976031855567,
+      "lo": 0.004967287632971594,
+      "hi": 0.029296716237063872,
+      "p": 0.004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 839,
+      "diff": 0.06158699264520179,
+      "lo": 0.04999727134249884,
+      "hi": 0.07310224030193721,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 841,
+      "diff": 0.05064746666580161,
+      "lo": 0.03876701857935158,
+      "hi": 0.062334813322528965,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "strict - outcome",
+      "metric": "mean prefix_frac of flawed samples",
+      "n_shared_prompts": 843,
+      "diff": 0.022464375739034592,
+      "lo": 0.011322205404536663,
+      "hi": 0.03377050352345633,
+      "p": 0.0004
+    }
+  ]
+}

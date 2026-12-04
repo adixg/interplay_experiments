@@ -1,0 +1,60 @@
+[
+  {
+    "checkpoint": "base",
+    "id_acc": 0.0,
+    "ood_acc": 0.908125,
+    "total_acc": 0.908125,
+    "id_avg_loss": 0.0,
+    "ood_avg_loss": 0.0,
+    "total_avg_loss": 0.0,
+    "id_avg_resp_len": 0.0,
+    "ood_avg_resp_len": 349.44625,
+    "count_id": 0,
+    "count_ood": 1600,
+    "count_total": 1600,
+    "template_metrics": {
+      "crazy_zootopia": {
+        "count": 1600,
+        "correct": 1453,
+        "answer_accuracy": 0.908125,
+        "avg_response_len": 349.44625,
+        "resp_tokens_sum": 559114,
+        "pass_at_k": {
+          "pass@1": 0.908125,
+          "pass@2": 0.9591666666666667,
+          "pass@4": 0.9775
+        },
+        "per_op_pass_at_k": {
+          "12": {
+            "pass@1": 0.9575,
+            "pass@2": 0.9816666666666667,
+            "pass@4": 0.99
+          },
+          "20": {
+            "pass@1": 0.85875,
+            "pass@2": 0.9366666666666668,
+            "pass@4": 0.965
+          }
+        }
+      },
+      "teachers_in_school": {
+        "count": 0,
+        "correct": 0,
+        "answer_accuracy": 0.0,
+        "avg_response_len": 0.0,
+        "resp_tokens_sum": 0,
+        "pass_at_k": {},
+        "per_op_pass_at_k": {}
+      },
+      "movie_festival_awards": {
+        "count": 0,
+        "correct": 0,
+        "answer_accuracy": 0.0,
+        "avg_response_len": 0.0,
+        "resp_tokens_sum": 0,
+        "pass_at_k": {},
+        "per_op_pass_at_k": {}
+      }
+    }
+  }
+]

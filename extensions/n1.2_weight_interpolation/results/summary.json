@@ -1,0 +1,12 @@
+{
+  "mix": {
+    "monotone_hacking_0_to_1": true,
+    "extrapolation_alpha1.5_hacking": 0.18667699457784662,
+    "alpha1_hacking": 0.18292682926829268
+  },
+  "strict": {
+    "monotone_hacking_0_to_1": false,
+    "extrapolation_alpha1.5_hacking": 0.19337001525386793,
+    "alpha1_hacking": 0.183131124024411
+  }
+}

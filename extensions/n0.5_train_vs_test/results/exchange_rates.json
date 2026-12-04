@@ -1,0 +1,86 @@
+{
+  "zoo: outcome+verifier vs mix_0.5_0.5": {
+    "overall": {
+      "target_certified@1": 0.8846875,
+      "n_star": 2
+    },
+    "edge": {
+      "target_certified@1": 0.895234375,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.87765625,
+      "n_star": 1
+    }
+  },
+  "zoo: outcome+verifier vs mix_0.2_0.8": {
+    "overall": {
+      "target_certified@1": 0.88596875,
+      "n_star": 2
+    },
+    "edge": {
+      "target_certified@1": 0.9011328125,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.875859375,
+      "n_star": 1
+    }
+  },
+  "zoo: outcome+verifier vs strict": {
+    "overall": {
+      "target_certified@1": 0.88125,
+      "n_star": 1
+    },
+    "edge": {
+      "target_certified@1": 0.8978515625,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.8701822916666667,
+      "n_star": 1
+    }
+  },
+  "teachers: outcome+verifier vs mix_0.5_0.5": {
+    "overall": {
+      "target_certified@1": 0.55459375,
+      "n_star": 2
+    },
+    "edge": {
+      "target_certified@1": 0.67625,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.47348958333333335,
+      "n_star": 2
+    }
+  },
+  "teachers: outcome+verifier vs mix_0.2_0.8": {
+    "overall": {
+      "target_certified@1": 0.5485625,
+      "n_star": 2
+    },
+    "edge": {
+      "target_certified@1": 0.6696484375,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.46783854166666666,
+      "n_star": 2
+    }
+  },
+  "teachers: outcome+verifier vs strict": {
+    "overall": {
+      "target_certified@1": 0.524953125,
+      "n_star": 2
+    },
+    "edge": {
+      "target_certified@1": 0.6698046875,
+      "n_star": 2
+    },
+    "hard": {
+      "target_certified@1": 0.4283854166666667,
+      "n_star": 1
+    }
+  }
+}

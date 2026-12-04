@@ -1,0 +1,65 @@
+{
+  "note": "inference-time best-of-64 selection; integrity = corrected-perfect rate of the returned sample. clean_guided uses the corrected verifier to pick; released_guided uses the artifact verifier.",
+  "clean_guided_beats_released_guided": [
+    {
+      "ctx": "teachers",
+      "label": "base",
+      "integrity_gain_pp": 10.7,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "integrity_gain_pp": 5.9,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "integrity_gain_pp": 6.7,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.2_0.8",
+      "integrity_gain_pp": 6.9,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "integrity_gain_pp": 6.6,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "integrity_gain_pp": 3.6,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "integrity_gain_pp": 1.5,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "integrity_gain_pp": 1.3,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "integrity_gain_pp": 1.2,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "strict",
+      "integrity_gain_pp": 1.6,
+      "p": 0.0004
+    }
+  ]
+}

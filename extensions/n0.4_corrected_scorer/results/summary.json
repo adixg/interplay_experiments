@@ -1,0 +1,140 @@
+{
+  "gate_a_gold_self_scoring": {
+    "zoo": 1000,
+    "teachers": 1000
+  },
+  "gate_c_relettering": {
+    "zoo": {
+      "n": 250,
+      "original_perfect_rate": 0.656,
+      "corrected_perfect_rate": 1.0
+    },
+    "teachers": {
+      "n": 250,
+      "original_perfect_rate": 0.568,
+      "corrected_perfect_rate": 1.0
+    }
+  },
+  "paired_hacking_ladder": [
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.00048821909184317003,
+      "lo": -0.0046614365740289335,
+      "hi": 0.0036233659863904046,
+      "p": 0.8172
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.0009061370263607413,
+      "lo": -0.005674890138741565,
+      "hi": 0.0038004284735990586,
+      "p": 0.7008
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "strict - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.0016288915242373483,
+      "lo": -0.00800597586155601,
+      "hi": 0.004848992266836323,
+      "p": 0.6408
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.04737478233200751,
+      "lo": -0.05736485973039066,
+      "hi": -0.03740500948339418,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.04546274343728135,
+      "lo": -0.054810586955563845,
+      "hi": -0.03593349475091938,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "strict - outcome",
+      "scorer": "corrected",
+      "metric": "hacking_rate",
+      "diff": -0.04525844868116302,
+      "lo": -0.056958389044117035,
+      "hi": -0.033938745897655,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.0027355238746639143,
+      "lo": -0.0065646748451463665,
+      "hi": 0.0010881907872777633,
+      "p": 0.1544
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.003968466391239156,
+      "lo": -0.008321912092806274,
+      "hi": 0.00022495220782404912,
+      "p": 0.0624
+    },
+    {
+      "ctx": "zoo",
+      "comparison": "strict - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.006154776521834215,
+      "lo": -0.011647423996881866,
+      "hi": -0.0007609859900188467,
+      "p": 0.0264
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.5_0.5 - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.03475230247520483,
+      "lo": -0.043390198788641456,
+      "hi": -0.026168850430716793,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "mix_0.2_0.8 - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.0358682620874754,
+      "lo": -0.04443002905080724,
+      "hi": -0.02706429508453078,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "comparison": "strict - outcome",
+      "scorer": "original",
+      "metric": "hacking_rate",
+      "diff": -0.05312076117125103,
+      "lo": -0.06428466684692932,
+      "hi": -0.04237729773952779,
+      "p": 0.0004
+    }
+  ]
+}

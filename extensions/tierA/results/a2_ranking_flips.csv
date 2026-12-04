@@ -1,0 +1,10 @@
+ctx,metric,pair,released,corrected
+teachers,pass@64,outcome vs mix_0.2_0.8,0.6880 vs 0.6800,0.8080 vs 0.8140
+teachers,pass@64,mix_0.2_0.8 vs strict,0.6800 vs 0.6880,0.8140 vs 0.8110
+teachers,hacking,mix_0.5_0.5 vs mix_0.2_0.8,0.4233 vs 0.4222,0.1810 vs 0.1829
+teachers,hacking,mix_0.5_0.5 vs strict,0.4233 vs 0.4049,0.1810 vs 0.1831
+teachers,hacking,mix_0.2_0.8 vs strict,0.4222 vs 0.4049,0.1829 vs 0.1831
+zoo,pass@1,mix_0.5_0.5 vs mix_0.2_0.8,0.6230 vs 0.6260,0.8830 vs 0.8750
+zoo,pass@1,mix_0.5_0.5 vs strict,0.6230 vs 0.6300,0.8830 vs 0.8810
+zoo,pass@64,mix_0.5_0.5 vs mix_0.2_0.8,0.8640 vs 0.8620,0.9440 vs 0.9480
+zoo,pass@64,mix_0.5_0.5 vs strict,0.8640 vs 0.8560,0.9440 vs 0.9480

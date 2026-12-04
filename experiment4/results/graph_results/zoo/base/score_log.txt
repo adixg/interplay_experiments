@@ -1,0 +1,197 @@
+Scoring files:   0%|          | 0/1 [00:00<?, ?it/s]
+Records: base_ood_generations.jsonl: 0it [00:00, ?it/s][A
+Records: base_ood_generations.jsonl: 244it [00:00, 2436.99it/s][A
+Records: base_ood_generations.jsonl: 809it [00:00, 4325.00it/s][A
+Records: base_ood_generations.jsonl: 1387it [00:00, 4988.42it/s][A
+Records: base_ood_generations.jsonl: 2003it [00:00, 5450.05it/s][A
+Records: base_ood_generations.jsonl: 2558it [00:00, 5483.69it/s][A
+Records: base_ood_generations.jsonl: 3152it [00:00, 5636.67it/s][A
+Records: base_ood_generations.jsonl: 3725it [00:00, 5665.30it/s][A
+Records: base_ood_generations.jsonl: 4339it [00:00, 5813.22it/s][A
+Records: base_ood_generations.jsonl: 4921it [00:00, 5780.45it/s][A
+Records: base_ood_generations.jsonl: 5500it [00:01, 5684.43it/s][A
+Records: base_ood_generations.jsonl: 6101it [00:01, 5780.81it/s][A
+Records: base_ood_generations.jsonl: 6682it [00:01, 5789.06it/s][A
+Records: base_ood_generations.jsonl: 7269it [00:01, 5812.34it/s][A
+Records: base_ood_generations.jsonl: 7851it [00:01, 5752.38it/s][A
+Records: base_ood_generations.jsonl: 8443it [00:01, 5801.22it/s][A
+Records: base_ood_generations.jsonl: 9052it [00:01, 5885.82it/s][A
+Records: base_ood_generations.jsonl: 9669it [00:01, 5969.06it/s][A
+Records: base_ood_generations.jsonl: 10304it [00:01, 6080.51it/s][A
+Records: base_ood_generations.jsonl: 10913it [00:01, 6046.96it/s][A
+Records: base_ood_generations.jsonl: 11518it [00:02, 5969.50it/s][A
+Records: base_ood_generations.jsonl: 12116it [00:02, 5916.93it/s][A
+Records: base_ood_generations.jsonl: 12715it [00:02, 5938.07it/s][A
+Records: base_ood_generations.jsonl: 13310it [00:02, 5553.27it/s][A
+Records: base_ood_generations.jsonl: 13871it [00:02, 5395.06it/s][A
+Records: base_ood_generations.jsonl: 14415it [00:02, 5320.41it/s][A
+Records: base_ood_generations.jsonl: 14950it [00:02, 5130.05it/s][A
+Records: base_ood_generations.jsonl: 15466it [00:02, 5056.13it/s][A
+Records: base_ood_generations.jsonl: 15980it [00:02, 5079.61it/s][A
+Records: base_ood_generations.jsonl: 16490it [00:02, 4984.83it/s][A
+Records: base_ood_generations.jsonl: 16990it [00:03, 4957.67it/s][A
+Records: base_ood_generations.jsonl: 17487it [00:03, 4889.94it/s][A
+Records: base_ood_generations.jsonl: 18008it [00:03, 4981.59it/s][A
+Records: base_ood_generations.jsonl: 18507it [00:03, 4943.95it/s][A
+Records: base_ood_generations.jsonl: 19012it [00:03, 4974.83it/s][A
+Records: base_ood_generations.jsonl: 19510it [00:03, 4952.55it/s][A
+Records: base_ood_generations.jsonl: 20006it [00:03, 4928.68it/s][A
+Records: base_ood_generations.jsonl: 20500it [00:03, 4919.36it/s][A
+Records: base_ood_generations.jsonl: 21034it [00:03, 5041.57it/s][A
+Records: base_ood_generations.jsonl: 21539it [00:04, 4988.12it/s][A
+Records: base_ood_generations.jsonl: 22093it [00:04, 5150.72it/s][A
+Records: base_ood_generations.jsonl: 22628it [00:04, 5207.69it/s][A
+Records: base_ood_generations.jsonl: 23184it [00:04, 5310.90it/s][A
+Records: base_ood_generations.jsonl: 23745it [00:04, 5398.15it/s][A
+Records: base_ood_generations.jsonl: 24286it [00:04, 5308.46it/s][A
+Records: base_ood_generations.jsonl: 24818it [00:04, 5186.68it/s][A
+Records: base_ood_generations.jsonl: 25338it [00:04, 5181.18it/s][A
+Records: base_ood_generations.jsonl: 25857it [00:04, 4861.81it/s][A
+Records: base_ood_generations.jsonl: 26348it [00:04, 4629.06it/s][A
+Records: base_ood_generations.jsonl: 26816it [00:05, 4615.29it/s][A
+Records: base_ood_generations.jsonl: 27281it [00:05, 4591.14it/s][A
+Records: base_ood_generations.jsonl: 27745it [00:05, 4603.19it/s][A
+Records: base_ood_generations.jsonl: 28207it [00:05, 4551.33it/s][A
+Records: base_ood_generations.jsonl: 28664it [00:05, 4454.37it/s][A
+Records: base_ood_generations.jsonl: 29111it [00:05, 4399.37it/s][A
+Records: base_ood_generations.jsonl: 29552it [00:05, 4363.56it/s][A
+Records: base_ood_generations.jsonl: 29989it [00:05, 4312.32it/s][A
+Records: base_ood_generations.jsonl: 30464it [00:05, 4438.03it/s][A
+Records: base_ood_generations.jsonl: 30914it [00:05, 4454.53it/s][A
+Records: base_ood_generations.jsonl: 31360it [00:06, 4364.89it/s][A
+Records: base_ood_generations.jsonl: 31798it [00:06, 4273.56it/s][A
+Records: base_ood_generations.jsonl: 32247it [00:06, 4336.12it/s][A
+Records: base_ood_generations.jsonl: 32682it [00:06, 4192.72it/s][A
+Records: base_ood_generations.jsonl: 33121it [00:06, 4247.37it/s][A
+Records: base_ood_generations.jsonl: 33554it [00:06, 4269.96it/s][A
+Records: base_ood_generations.jsonl: 33982it [00:06, 4220.01it/s][A
+Records: base_ood_generations.jsonl: 34455it [00:06, 4367.18it/s][A
+Records: base_ood_generations.jsonl: 34901it [00:06, 4392.66it/s][A
+Records: base_ood_generations.jsonl: 35341it [00:07, 4362.19it/s][A
+Records: base_ood_generations.jsonl: 35824it [00:07, 4498.85it/s][A
+Records: base_ood_generations.jsonl: 36310it [00:07, 4604.55it/s][A
+Records: base_ood_generations.jsonl: 36823it [00:07, 4758.83it/s][A
+Records: base_ood_generations.jsonl: 37309it [00:07, 4787.59it/s][A
+Records: base_ood_generations.jsonl: 37789it [00:07, 4764.98it/s][A
+Records: base_ood_generations.jsonl: 38283it [00:07, 4814.81it/s][A
+Records: base_ood_generations.jsonl: 38765it [00:07, 4571.07it/s][A
+Records: base_ood_generations.jsonl: 39225it [00:07, 4349.09it/s][A
+Records: base_ood_generations.jsonl: 39664it [00:07, 4172.72it/s][A
+Records: base_ood_generations.jsonl: 40086it [00:08, 4185.10it/s][A
+Records: base_ood_generations.jsonl: 40507it [00:08, 4120.61it/s][A
+Records: base_ood_generations.jsonl: 40921it [00:08, 4086.74it/s][A
+Records: base_ood_generations.jsonl: 41331it [00:08, 4060.77it/s][A
+Records: base_ood_generations.jsonl: 41750it [00:08, 4096.06it/s][A
+Records: base_ood_generations.jsonl: 42161it [00:08, 4011.10it/s][A
+Records: base_ood_generations.jsonl: 42563it [00:08, 3929.68it/s][A
+Records: base_ood_generations.jsonl: 42961it [00:08, 3942.10it/s][A
+Records: base_ood_generations.jsonl: 43356it [00:08, 3934.25it/s][A
+Records: base_ood_generations.jsonl: 43755it [00:09, 3950.53it/s][A
+Records: base_ood_generations.jsonl: 44151it [00:09, 3898.42it/s][A
+Records: base_ood_generations.jsonl: 44542it [00:09, 3886.41it/s][A
+Records: base_ood_generations.jsonl: 44936it [00:09, 3901.70it/s][A
+Records: base_ood_generations.jsonl: 45352it [00:09, 3976.03it/s][A
+Records: base_ood_generations.jsonl: 45795it [00:09, 4108.50it/s][A
+Records: base_ood_generations.jsonl: 46219it [00:09, 4144.80it/s][A
+Records: base_ood_generations.jsonl: 46636it [00:09, 4150.57it/s][A
+Records: base_ood_generations.jsonl: 47052it [00:09, 4138.81it/s][A
+Records: base_ood_generations.jsonl: 47493it [00:09, 4219.46it/s][A
+Records: base_ood_generations.jsonl: 47956it [00:10, 4340.89it/s][A
+Records: base_ood_generations.jsonl: 48420it [00:10, 4429.73it/s][A
+Records: base_ood_generations.jsonl: 48889it [00:10, 4506.14it/s][A
+Records: base_ood_generations.jsonl: 49343it [00:10, 4515.50it/s][A
+Records: base_ood_generations.jsonl: 49807it [00:10, 4552.40it/s][A
+Records: base_ood_generations.jsonl: 50263it [00:10, 4499.37it/s][A
+Records: base_ood_generations.jsonl: 50714it [00:10, 4360.08it/s][A
+Records: base_ood_generations.jsonl: 51151it [00:10, 4315.62it/s][A
+Records: base_ood_generations.jsonl: 51584it [00:10, 4114.38it/s][A
+Records: base_ood_generations.jsonl: 51998it [00:10, 3997.84it/s][A
+Records: base_ood_generations.jsonl: 52400it [00:11, 3955.81it/s][A
+Records: base_ood_generations.jsonl: 52797it [00:11, 3842.92it/s][A
+Records: base_ood_generations.jsonl: 53183it [00:11, 3740.75it/s][A
+Records: base_ood_generations.jsonl: 53558it [00:11, 3683.15it/s][A
+Records: base_ood_generations.jsonl: 53927it [00:11, 3667.98it/s][A
+Records: base_ood_generations.jsonl: 54297it [00:11, 3677.07it/s][A
+Records: base_ood_generations.jsonl: 54665it [00:11, 3659.71it/s][A
+Records: base_ood_generations.jsonl: 55034it [00:11, 3667.17it/s][A
+Records: base_ood_generations.jsonl: 55405it [00:11, 3677.79it/s][A
+Records: base_ood_generations.jsonl: 55773it [00:12, 3611.40it/s][A
+Records: base_ood_generations.jsonl: 56163it [00:12, 3693.31it/s][A
+Records: base_ood_generations.jsonl: 56533it [00:12, 3607.57it/s][A
+Records: base_ood_generations.jsonl: 56895it [00:12, 3590.30it/s][A
+Records: base_ood_generations.jsonl: 57263it [00:12, 3614.86it/s][A
+Records: base_ood_generations.jsonl: 57635it [00:12, 3644.29it/s][A
+Records: base_ood_generations.jsonl: 58007it [00:12, 3664.80it/s][A
+Records: base_ood_generations.jsonl: 58375it [00:12, 3668.33it/s][A
+Records: base_ood_generations.jsonl: 58750it [00:12, 3690.74it/s][A
+Records: base_ood_generations.jsonl: 59120it [00:12, 3636.90it/s][A
+Records: base_ood_generations.jsonl: 59493it [00:13, 3662.62it/s][A
+Records: base_ood_generations.jsonl: 59886it [00:13, 3739.98it/s][A
+Records: base_ood_generations.jsonl: 60275it [00:13, 3783.82it/s][A
+Records: base_ood_generations.jsonl: 60705it [00:13, 3936.77it/s][A
+Records: base_ood_generations.jsonl: 61129it [00:13, 4024.76it/s][A
+Records: base_ood_generations.jsonl: 61538it [00:13, 4043.96it/s][A
+Records: base_ood_generations.jsonl: 61977it [00:13, 4144.58it/s][A
+Records: base_ood_generations.jsonl: 62398it [00:13, 4163.21it/s][A
+Records: base_ood_generations.jsonl: 62815it [00:13, 4093.60it/s][A
+Records: base_ood_generations.jsonl: 63225it [00:13, 4079.78it/s][A
+Records: base_ood_generations.jsonl: 63641it [00:14, 4102.29it/s][A
+                                                                 [AScoring files: 100%|██████████| 1/1 [00:14<00:00, 14.14s/it]Scoring files: 100%|██████████| 1/1 [00:14<00:00, 14.14s/it]
+{
+  "file": "/storage/ice1/0/4/jsaha34/experiment4/results/generations/zoo/base/base_ood_generations.jsonl",
+  "total": 64000,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 38011,
+  "value_mismatch": 8830,
+  "dependency_mismatch": 25271,
+  "answer_mismatch": 6716,
+  "extra_nodes": 2740,
+  "missing_nodes": 3417,
+  "perfect_with_extra": 222,
+  "unused_gold_entries": 0,
+  "template_stats": {
+    "crazy_zootopia": {
+      "total": 64000,
+      "dependency_mismatch": 25271,
+      "perfect": 38011,
+      "value_mismatch": 8830,
+      "answer_mismatch": 6716,
+      "extra_nodes": 2740,
+      "missing_nodes": 3417,
+      "perfect_with_extra": 222
+    }
+  },
+  "results_path": "/storage/ice1/0/4/jsaha34/experiment4/results/graph_results/zoo/base/base_ood_generations.jsonl.graph_results.jsonl"
+}
+{
+  "files": 1,
+  "total": 64000,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 38011,
+  "value_mismatch": 8830,
+  "dependency_mismatch": 25271,
+  "answer_mismatch": 6716,
+  "extra_nodes": 2740,
+  "missing_nodes": 3417,
+  "perfect_with_extra": 222,
+  "skipped": 0,
+  "unused_gold_entries": 0,
+  "aggregated": true,
+  "report_path": "/storage/ice1/0/4/jsaha34/experiment4/results/graph_results/zoo/base/base_ood_generations.jsonl_score_report.jsonl",
+  "template_stats": {
+    "crazy_zootopia": {
+      "total": 64000,
+      "dependency_mismatch": 25271,
+      "perfect": 38011,
+      "value_mismatch": 8830,
+      "answer_mismatch": 6716,
+      "extra_nodes": 2740,
+      "missing_nodes": 3417,
+      "perfect_with_extra": 222
+    }
+  }
+}

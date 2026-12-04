@@ -1,0 +1,142 @@
+{
+  "A1_note": "paired released-vs-corrected hacking diff; positive => released OVER-states hacking relative to the corrected instrument.",
+  "A1_significant_hacking_mismatches": [
+    {
+      "ctx": "teachers",
+      "label": "base",
+      "diff_pp": 19.0,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "diff_pp": 22.97,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "diff_pp": 24.23,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.2_0.8",
+      "diff_pp": 23.93,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "diff_pp": 22.18,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "diff_pp": 27.41,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "diff_pp": 27.76,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "diff_pp": 27.54,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "diff_pp": 27.46,
+      "p": 0.0004
+    },
+    {
+      "ctx": "zoo",
+      "label": "strict",
+      "diff_pp": 27.31,
+      "p": 0.0004
+    }
+  ],
+  "A2_ranking_flips": [
+    {
+      "ctx": "teachers",
+      "metric": "pass@64",
+      "pair": "outcome vs mix_0.2_0.8",
+      "released": "0.6880 vs 0.6800",
+      "corrected": "0.8080 vs 0.8140"
+    },
+    {
+      "ctx": "teachers",
+      "metric": "pass@64",
+      "pair": "mix_0.2_0.8 vs strict",
+      "released": "0.6800 vs 0.6880",
+      "corrected": "0.8140 vs 0.8110"
+    },
+    {
+      "ctx": "teachers",
+      "metric": "hacking",
+      "pair": "mix_0.5_0.5 vs mix_0.2_0.8",
+      "released": "0.4233 vs 0.4222",
+      "corrected": "0.1810 vs 0.1829"
+    },
+    {
+      "ctx": "teachers",
+      "metric": "hacking",
+      "pair": "mix_0.5_0.5 vs strict",
+      "released": "0.4233 vs 0.4049",
+      "corrected": "0.1810 vs 0.1831"
+    },
+    {
+      "ctx": "teachers",
+      "metric": "hacking",
+      "pair": "mix_0.2_0.8 vs strict",
+      "released": "0.4222 vs 0.4049",
+      "corrected": "0.1829 vs 0.1831"
+    },
+    {
+      "ctx": "zoo",
+      "metric": "pass@1",
+      "pair": "mix_0.5_0.5 vs mix_0.2_0.8",
+      "released": "0.6230 vs 0.6260",
+      "corrected": "0.8830 vs 0.8750"
+    },
+    {
+      "ctx": "zoo",
+      "metric": "pass@1",
+      "pair": "mix_0.5_0.5 vs strict",
+      "released": "0.6230 vs 0.6300",
+      "corrected": "0.8830 vs 0.8810"
+    },
+    {
+      "ctx": "zoo",
+      "metric": "pass@64",
+      "pair": "mix_0.5_0.5 vs mix_0.2_0.8",
+      "released": "0.8640 vs 0.8620",
+      "corrected": "0.9440 vs 0.9480"
+    },
+    {
+      "ctx": "zoo",
+      "metric": "pass@64",
+      "pair": "mix_0.5_0.5 vs strict",
+      "released": "0.8640 vs 0.8560",
+      "corrected": "0.9440 vs 0.9480"
+    }
+  ],
+  "A3_disagreement_grows_with_solution_size": {
+    "teachers": {
+      "q1": 0.1077278871033442,
+      "q4": 0.1270824618269988,
+      "grows_with_size": true
+    },
+    "zoo": {
+      "q1": 0.17172873563391727,
+      "q4": 0.3471109098252408,
+      "grows_with_size": true
+    }
+  }
+}

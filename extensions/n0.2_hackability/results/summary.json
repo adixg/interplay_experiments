@@ -1,0 +1,344 @@
+{
+  "significant_coefficients": [
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "feature": "max_fanin",
+      "beta": 0.27602000798980175,
+      "lo": 0.058034405795052604,
+      "hi": 0.5064723601398758,
+      "sig": true,
+      "n_problems": 996
+    },
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "feature": "width",
+      "beta": -0.3546514729296617,
+      "lo": -0.7100497773362155,
+      "hi": -0.02859791345236404,
+      "sig": true,
+      "n_problems": 996
+    },
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "feature": "mode_reverse",
+      "beta": 2.0705700279609616,
+      "lo": 1.224741599197015,
+      "hi": 3.0703715314503017,
+      "sig": true,
+      "n_problems": 996
+    },
+    {
+      "ctx": "zoo",
+      "label": "base",
+      "feature": "gold_len",
+      "beta": -1.463590724284768,
+      "lo": -2.5837930557669515,
+      "hi": -0.40719924170504557,
+      "sig": true,
+      "n_problems": 996
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "feature": "depth",
+      "beta": -0.587060841776654,
+      "lo": -1.2667294128350728,
+      "hi": -0.03468274124385171,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "feature": "n_leaves",
+      "beta": -0.47367882441341747,
+      "lo": -1.0757437027284176,
+      "hi": -0.039518066336637236,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "feature": "width",
+      "beta": -0.6054359435055996,
+      "lo": -1.1000882342793095,
+      "hi": -0.24960374768453408,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "feature": "mode_reverse",
+      "beta": 3.0689378985552445,
+      "lo": 1.8115493500555473,
+      "hi": 4.7571113679357735,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "outcome",
+      "feature": "gold_len",
+      "beta": -1.6090796533235152,
+      "lo": -2.891767518537259,
+      "hi": -0.4204034088109537,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "feature": "depth",
+      "beta": -0.5433716012811833,
+      "lo": -1.1493165729914467,
+      "hi": -0.038000342248747,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "feature": "n_leaves",
+      "beta": -0.4815717714872887,
+      "lo": -0.9800105341093405,
+      "hi": -0.11916366920535618,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "feature": "width",
+      "beta": -0.5724571068887984,
+      "lo": -1.0379165088504365,
+      "hi": -0.1769422290662312,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "feature": "mode_reverse",
+      "beta": 3.370054586044041,
+      "lo": 1.8262814309784052,
+      "hi": 5.16212070805719,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.5_0.5",
+      "feature": "gold_len",
+      "beta": -1.9169037300359069,
+      "lo": -3.575072342643345,
+      "hi": -0.3212828747456517,
+      "sig": true,
+      "n_problems": 987
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "feature": "depth",
+      "beta": -0.6331972674885036,
+      "lo": -1.2762161035430808,
+      "hi": -0.08882621652852428,
+      "sig": true,
+      "n_problems": 986
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "feature": "width",
+      "beta": -0.5608680075267024,
+      "lo": -0.9822473572104743,
+      "hi": -0.1342810638016825,
+      "sig": true,
+      "n_problems": 986
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "feature": "mode_reverse",
+      "beta": 3.109617743092703,
+      "lo": 1.6313363718801948,
+      "hi": 5.487435110423103,
+      "sig": true,
+      "n_problems": 986
+    },
+    {
+      "ctx": "zoo",
+      "label": "mix_0.2_0.8",
+      "feature": "gold_len",
+      "beta": -1.507714732547045,
+      "lo": -3.23593463995022,
+      "hi": -0.2278286716232219,
+      "sig": true,
+      "n_problems": 986
+    },
+    {
+      "ctx": "zoo",
+      "label": "strict",
+      "feature": "width",
+      "beta": -0.5180766012153671,
+      "lo": -1.116408754676106,
+      "hi": -0.08000270423998182,
+      "sig": true,
+      "n_problems": 989
+    },
+    {
+      "ctx": "zoo",
+      "label": "strict",
+      "feature": "mode_reverse",
+      "beta": 3.628293069384636,
+      "lo": 2.1278595749380846,
+      "hi": 5.754620458176295,
+      "sig": true,
+      "n_problems": 989
+    },
+    {
+      "ctx": "zoo",
+      "label": "strict",
+      "feature": "gold_len",
+      "beta": -1.9930428582673434,
+      "lo": -3.6500244743688883,
+      "hi": -0.52608401190215,
+      "sig": true,
+      "n_problems": 989
+    },
+    {
+      "ctx": "teachers",
+      "label": "base",
+      "feature": "max_fanin",
+      "beta": 0.2926525908150188,
+      "lo": 0.11103788663553936,
+      "hi": 0.4813392529878501,
+      "sig": true,
+      "n_problems": 952
+    },
+    {
+      "ctx": "teachers",
+      "label": "base",
+      "feature": "log_answer_mag",
+      "beta": -0.30617602686459294,
+      "lo": -0.6289803213784319,
+      "hi": -0.050863897957749156,
+      "sig": true,
+      "n_problems": 952
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "feature": "max_fanin",
+      "beta": 0.24581178969983658,
+      "lo": 0.08591145749628548,
+      "hi": 0.41031676648941434,
+      "sig": true,
+      "n_problems": 944
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "feature": "n_leaves",
+      "beta": -0.22226764836610644,
+      "lo": -0.3919822186605252,
+      "hi": -0.05518106171231197,
+      "sig": true,
+      "n_problems": 944
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "feature": "mode_reverse",
+      "beta": 1.0231534722855746,
+      "lo": 0.4118458706765253,
+      "hi": 1.7257630490587221,
+      "sig": true,
+      "n_problems": 944
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "feature": "max_fanin",
+      "beta": 0.304855130701187,
+      "lo": 0.11267528602802485,
+      "hi": 0.514736615133206,
+      "sig": true,
+      "n_problems": 939
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "feature": "n_leaves",
+      "beta": -0.244243720584398,
+      "lo": -0.44855748687751595,
+      "hi": -0.016052300303587723,
+      "sig": true,
+      "n_problems": 939
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "feature": "mode_reverse",
+      "beta": 1.6204498094663096,
+      "lo": 0.8077457348729581,
+      "hi": 2.4535887088567656,
+      "sig": true,
+      "n_problems": 939
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.2_0.8",
+      "feature": "max_fanin",
+      "beta": 0.29632044523939366,
+      "lo": 0.09541628977165681,
+      "hi": 0.5178587517758669,
+      "sig": true,
+      "n_problems": 934
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.2_0.8",
+      "feature": "mode_reverse",
+      "beta": 1.3807742375458474,
+      "lo": 0.5332505201484895,
+      "hi": 2.2484446815110726,
+      "sig": true,
+      "n_problems": 934
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "feature": "max_fanin",
+      "beta": 0.31885692680970534,
+      "lo": 0.0896739474988686,
+      "hi": 0.5072219422284334,
+      "sig": true,
+      "n_problems": 944
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "feature": "n_leaves",
+      "beta": -0.26441850284022356,
+      "lo": -0.525501579087799,
+      "hi": -0.0014709502591342993,
+      "sig": true,
+      "n_problems": 944
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "feature": "mode_reverse",
+      "beta": 1.2143039118453294,
+      "lo": 0.3429772664583514,
+      "hi": 2.179472414933656,
+      "sig": true,
+      "n_problems": 944
+    }
+  ]
+}

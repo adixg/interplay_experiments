@@ -1,0 +1,198 @@
+Scoring files:   0%|          | 0/1 [00:00<?, ?it/s]
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 0it [00:00, ?it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 345it [00:00, 3446.04it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 931it [00:00, 4865.02it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 1512it [00:00, 5295.64it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 2114it [00:00, 5579.20it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 2681it [00:00, 5611.05it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 3257it [00:00, 5658.55it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 3829it [00:00, 5678.07it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 4450it [00:00, 5846.33it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 5035it [00:00, 5724.87it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 5663it [00:01, 5891.49it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 6267it [00:01, 5934.26it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 6861it [00:01, 5841.14it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 7446it [00:01, 5784.84it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 8025it [00:01, 5775.50it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 8604it [00:01, 5778.36it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 9235it [00:01, 5934.77it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 9829it [00:01, 5877.88it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 10418it [00:01, 5879.56it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 11049it [00:01, 6006.87it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 11650it [00:02, 5957.55it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 12250it [00:02, 5970.02it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 12848it [00:02, 5869.86it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 13436it [00:02, 5539.67it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 13994it [00:02, 5259.16it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 14525it [00:02, 5185.06it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 15056it [00:02, 5217.02it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 15591it [00:02, 5253.12it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 16119it [00:02, 5172.50it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 16638it [00:02, 5106.14it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 17162it [00:03, 5143.52it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 17678it [00:03, 5085.77it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 18188it [00:03, 4974.44it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 18687it [00:03, 4831.67it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 19196it [00:03, 4902.71it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 19696it [00:03, 4928.31it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 20197it [00:03, 4949.29it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 20693it [00:03, 4782.24it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 21219it [00:03, 4919.06it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 21713it [00:04, 4866.50it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 22223it [00:04, 4932.91it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 22735it [00:04, 4986.14it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 23256it [00:04, 5051.44it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 23801it [00:04, 5168.69it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 24319it [00:04, 5061.34it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 24826it [00:04, 5005.90it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 25328it [00:04, 4982.07it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 25827it [00:04, 4785.06it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 26308it [00:04, 4519.96it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 26764it [00:05, 4390.04it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 27206it [00:05, 4389.71it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 27667it [00:05, 4450.79it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 28114it [00:05, 4270.08it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 28544it [00:05, 4240.06it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 28970it [00:05, 4125.13it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 29400it [00:05, 4173.04it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 29823it [00:05, 4187.14it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 30263it [00:05, 4248.41it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 30689it [00:06, 4213.37it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 31145it [00:06, 4315.21it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 31580it [00:06, 4324.76it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 32055it [00:06, 4449.21it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 32501it [00:06, 4274.22it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 32931it [00:06, 4221.15it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 33355it [00:06, 4166.48it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 33781it [00:06, 4190.38it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 34219it [00:06, 4243.72it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 34683it [00:06, 4358.93it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 35133it [00:07, 4400.13it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 35629it [00:07, 4564.15it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 36135it [00:07, 4709.13it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 36641it [00:07, 4813.14it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 37153it [00:07, 4902.78it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 37660it [00:07, 4950.26it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 38162it [00:07, 4969.32it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 38660it [00:07, 4728.42it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 39136it [00:07, 4441.42it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 39585it [00:08, 4253.81it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 40015it [00:08, 4170.64it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 40435it [00:08, 4079.53it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 40845it [00:08, 4050.29it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 41252it [00:08, 3962.86it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 41649it [00:08, 3917.78it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 42057it [00:08, 3963.37it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 42454it [00:08, 3944.44it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 42857it [00:08, 3968.69it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 43255it [00:08, 3867.03it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 43661it [00:09, 3920.42it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 44054it [00:09, 3894.48it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 44465it [00:09, 3956.53it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 44862it [00:09, 3960.02it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 45296it [00:09, 4069.72it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 45715it [00:09, 4105.20it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 46126it [00:09, 4064.10it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 46533it [00:09, 3963.61it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 46942it [00:09, 3999.78it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 47381it [00:09, 4112.64it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 47838it [00:10, 4247.76it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 48268it [00:10, 4263.09it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 48739it [00:10, 4394.66it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 49186it [00:10, 4417.07it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 49628it [00:10, 4380.93it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 50067it [00:10, 4377.69it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 50505it [00:10, 4347.41it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 50940it [00:10, 4322.61it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 51373it [00:10, 4075.18it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 51784it [00:11, 3908.44it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 52178it [00:11, 3893.11it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 52570it [00:11, 3716.36it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 52951it [00:11, 3741.93it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 53328it [00:11, 3668.55it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 53697it [00:11, 3674.37it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 54066it [00:11, 3620.47it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 54429it [00:11, 3609.02it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 54791it [00:11, 3592.99it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 55151it [00:11, 3574.21it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 55544it [00:12, 3677.13it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 55913it [00:12, 3501.74it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 56272it [00:12, 3524.31it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 56642it [00:12, 3574.57it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 57017it [00:12, 3623.67it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 57381it [00:12, 3562.86it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 57789it [00:12, 3713.92it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 58162it [00:12, 3624.59it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 58526it [00:12, 3543.41it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 58913it [00:12, 3637.36it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 59330it [00:13, 3790.65it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 59711it [00:13, 3670.45it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 60124it [00:13, 3803.21it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 60528it [00:13, 3869.18it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 60917it [00:13, 3870.58it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 61338it [00:13, 3970.36it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 61754it [00:13, 4026.40it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 62186it [00:13, 4112.00it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 62598it [00:13, 4091.82it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 63008it [00:14, 4054.51it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 63419it [00:14, 4068.62it/s][A
+Records: contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl: 63838it [00:14, 4104.58it/s][A
+                                                                                                    [AScoring files: 100%|██████████| 1/1 [00:14<00:00, 14.25s/it]Scoring files: 100%|██████████| 1/1 [00:14<00:00, 14.25s/it]
+{
+  "file": "/storage/ice1/0/4/jsaha34/experiment4/results/generations/teachers/mix_0.5_0.5/contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl",
+  "total": 64000,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 24993,
+  "value_mismatch": 25134,
+  "dependency_mismatch": 37971,
+  "answer_mismatch": 20661,
+  "extra_nodes": 8564,
+  "missing_nodes": 12579,
+  "perfect_with_extra": 953,
+  "unused_gold_entries": 0,
+  "template_stats": {
+    "teachers_in_school": {
+      "total": 64000,
+      "value_mismatch": 25134,
+      "dependency_mismatch": 37971,
+      "answer_mismatch": 20661,
+      "missing_nodes": 12579,
+      "extra_nodes": 8564,
+      "perfect": 24993,
+      "perfect_with_extra": 953
+    }
+  },
+  "results_path": "/storage/ice1/0/4/jsaha34/experiment4/results/graph_results/teachers/mix_0.5_0.5/contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl.graph_results.jsonl"
+}
+{
+  "files": 1,
+  "total": 64000,
+  "missing_solution": 0,
+  "missing_gold": 0,
+  "parse_fail": 0,
+  "perfect": 24993,
+  "value_mismatch": 25134,
+  "dependency_mismatch": 37971,
+  "answer_mismatch": 20661,
+  "extra_nodes": 8564,
+  "missing_nodes": 12579,
+  "perfect_with_extra": 953,
+  "skipped": 0,
+  "unused_gold_entries": 0,
+  "aggregated": true,
+  "report_path": "/storage/ice1/0/4/jsaha34/experiment4/results/graph_results/teachers/mix_0.5_0.5/contextzoo_0.9zoo_0.1teacher_process0.5_ood_generations.jsonl_score_report.jsonl",
+  "template_stats": {
+    "teachers_in_school": {
+      "total": 64000,
+      "value_mismatch": 25134,
+      "dependency_mismatch": 37971,
+      "answer_mismatch": 20661,
+      "missing_nodes": 12579,
+      "extra_nodes": 8564,
+      "perfect": 24993,
+      "perfect_with_extra": 953
+    }
+  }
+}

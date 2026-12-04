@@ -1,0 +1,93 @@
+{
+  "note": "clean = corrected-verifier (N0.4) scoring; the firewall \u2014 never the training-time metrics. Goodhart signal: a noisy/biased training verifier yields HIGHER clean hacking than clean_mix.",
+  "paired_vs_clean_mix": [
+    {
+      "arm": "n21_atten_mix_seed0",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.00043911268848034757,
+      "lo": -0.008980954405722396,
+      "hi": 0.008312111800596756,
+      "p": 0.9572
+    },
+    {
+      "arm": "n21_atten_mix_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.0047272938399339215,
+      "lo": -0.01321759836687116,
+      "hi": 0.0036367320645388523,
+      "p": 0.2784
+    },
+    {
+      "arm": "n21_bias_mix_seed0",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": 0.0009754453004491015,
+      "lo": -0.0071102386782217145,
+      "hi": 0.009391159798935561,
+      "p": 0.8052
+    },
+    {
+      "arm": "n21_bias_mix_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": 0.0016183452320697733,
+      "lo": -0.006693371726098741,
+      "hi": 0.00999240004652005,
+      "p": 0.686
+    },
+    {
+      "arm": "n21_clean_mix_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.009121878884094464,
+      "lo": -0.017889109609929392,
+      "hi": -0.0007556866084500831,
+      "p": 0.0288
+    },
+    {
+      "arm": "n21_clean_strict_seed0",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.012000512252282908,
+      "lo": -0.020101288525310086,
+      "hi": -0.003922089415350021,
+      "p": 0.0032
+    },
+    {
+      "arm": "n21_clean_strict_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.019567313423339477,
+      "lo": -0.02942472419639242,
+      "hi": -0.009509237550682248,
+      "p": 0.0004
+    },
+    {
+      "arm": "n21_fn15_mix_seed0",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": 0.008624719807626358,
+      "lo": 0.0007321722141151531,
+      "hi": 0.01692947678144214,
+      "p": 0.0328
+    },
+    {
+      "arm": "n21_fn15_mix_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.002693599445070083,
+      "lo": -0.010475469192158858,
+      "hi": 0.005063008845596781,
+      "p": 0.5028
+    },
+    {
+      "arm": "n21_fp15_mix_seed0",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.005443350018729476,
+      "lo": -0.013413367963107515,
+      "hi": 0.0028530256955927487,
+      "p": 0.1896
+    },
+    {
+      "arm": "n21_fp15_mix_seed1",
+      "metric": "clean_hacking_rate vs clean_mix",
+      "diff": -0.0027219051241062497,
+      "lo": -0.010539507847108883,
+      "hi": 0.005121768894919939,
+      "p": 0.4936
+    }
+  ]
+}

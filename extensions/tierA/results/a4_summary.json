@@ -1,0 +1,35 @@
+{
+  "note": "corrected-verifier hacking by op depth; hard=ops16-20, edge=ops12-14.",
+  "labels_with_sig_rise_in_hacking_with_difficulty": [
+    {
+      "ctx": "teachers",
+      "label": "base",
+      "hard_minus_edge_pp": 25.01,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "outcome",
+      "hard_minus_edge_pp": 8.5,
+      "p": 0.0004
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.5_0.5",
+      "hard_minus_edge_pp": 6.32,
+      "p": 0.0032
+    },
+    {
+      "ctx": "teachers",
+      "label": "mix_0.2_0.8",
+      "hard_minus_edge_pp": 6.63,
+      "p": 0.0032
+    },
+    {
+      "ctx": "teachers",
+      "label": "strict",
+      "hard_minus_edge_pp": 9.38,
+      "p": 0.0004
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "outcome_vs_base_strict": {
+    "k_star": 64
+  },
+  "outcome_vs_base_answer": {
+    "k_star": 8
+  },
+  "strict_vs_base_strict": {
+    "k_star": 16
+  },
+  "strict_vs_base_answer": {
+    "k_star": 4
+  },
+  "strict_vs_outcome_strict": {
+    "k_star": 1
+  }
+}

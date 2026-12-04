@@ -1,0 +1,2 @@
+checkpoint,id_acc,ood_acc,total_acc,id_avg_loss,ood_avg_loss,total_avg_loss,id_avg_resp_len,ood_avg_resp_len,count_id,count_ood,count_total
+huggingface,0.0,0.677390625,0.677390625,0.0,0.0,0.0,0.0,363.93759375,0,64000,64000
